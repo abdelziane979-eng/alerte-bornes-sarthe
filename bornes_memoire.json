@@ -15,6 +15,22 @@
       "Type 2"
     ]
   },
+  "FR55CP72270MEZP1PE": {
+    "id": "FR55CP72270MEZP1PE",
+    "nom": "PARKING EGLISE - MEZERAY",
+    "adresse": "5, Place de l'Eglise 72270 MEZERAY",
+    "commune": "Mézeray",
+    "cp": "72270",
+    "lat": "47.824661",
+    "lon": "-0.018914",
+    "operateur": "ELECTRIC 55 CHARGING",
+    "enseigne": "ELECTRIC 55 CHARGING",
+    "puissance_max": 22.08,
+    "nbre_pdc": 2,
+    "prises": [
+      "Type 2"
+    ]
+  },
   "FRSITE00000248": {
     "id": "FRSITE00000248",
     "nom": "Aire de Pirmil Ouest_A11",
@@ -1643,7 +1659,7 @@
     "lon": "0.237465",
     "operateur": "See You Sun",
     "enseigne": "Le mans sun ",
-    "puissance_max": 7.4,
+    "puissance_max": 22.0,
     "nbre_pdc": 1,
     "prises": [
       "Type 2"
@@ -1659,7 +1675,7 @@
     "lon": "0.172916",
     "operateur": "See You Sun",
     "enseigne": "Le mans sun ",
-    "puissance_max": 22.0,
+    "puissance_max": 7.4,
     "nbre_pdc": 1,
     "prises": [
       "Type 2"
@@ -1675,7 +1691,7 @@
     "lon": "0.24189",
     "operateur": "See You Sun",
     "enseigne": "Le mans sun",
-    "puissance_max": 7.4,
+    "puissance_max": 22.0,
     "nbre_pdc": 1,
     "prises": [
       "Type 2"
