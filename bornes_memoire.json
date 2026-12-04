@@ -31,6 +31,22 @@
       "Type 2"
     ]
   },
+  "FR55CP72610SPCP9PLM2": {
+    "id": "FR55CP72610SPCP9PLM2",
+    "nom": "PARKING DU MANOIR - SAINT-PATERNE-LE CHEVAIN",
+    "adresse": "24, Rue du Château 72610 Saint-Paterne - Le Chevain",
+    "commune": "Saint-Paterne - Le Chevain",
+    "cp": "72610",
+    "lat": "48.433633",
+    "lon": "0.125522",
+    "operateur": "ELECTRIC 55 CHARGING",
+    "enseigne": "ELECTRIC 55 CHARGING",
+    "puissance_max": 22.08,
+    "nbre_pdc": 2,
+    "prises": [
+      "Type 2"
+    ]
+  },
   "FRSITE00000248": {
     "id": "FRSITE00000248",
     "nom": "Aire de Pirmil Ouest_A11",
@@ -1659,7 +1675,7 @@
     "lon": "0.237465",
     "operateur": "See You Sun",
     "enseigne": "Le mans sun ",
-    "puissance_max": 22.0,
+    "puissance_max": 7.4,
     "nbre_pdc": 1,
     "prises": [
       "Type 2"
@@ -1675,7 +1691,7 @@
     "lon": "0.172916",
     "operateur": "See You Sun",
     "enseigne": "Le mans sun ",
-    "puissance_max": 7.4,
+    "puissance_max": 22.0,
     "nbre_pdc": 1,
     "prises": [
       "Type 2"
@@ -1691,7 +1707,7 @@
     "lon": "0.24189",
     "operateur": "See You Sun",
     "enseigne": "Le mans sun",
-    "puissance_max": 22.0,
+    "puissance_max": 7.4,
     "nbre_pdc": 1,
     "prises": [
       "Type 2"
