@@ -1675,7 +1675,7 @@
     "lon": "0.237465",
     "operateur": "See You Sun",
     "enseigne": "Le mans sun ",
-    "puissance_max": 22.0,
+    "puissance_max": 7.4,
     "nbre_pdc": 1,
     "prises": [
       "Type 2"
@@ -1691,7 +1691,7 @@
     "lon": "0.172916",
     "operateur": "See You Sun",
     "enseigne": "Le mans sun ",
-    "puissance_max": 22.0,
+    "puissance_max": 7.4,
     "nbre_pdc": 1,
     "prises": [
       "Type 2"
@@ -1707,7 +1707,7 @@
     "lon": "0.24189",
     "operateur": "See You Sun",
     "enseigne": "Le mans sun",
-    "puissance_max": 22.0,
+    "puissance_max": 7.4,
     "nbre_pdc": 1,
     "prises": [
       "Type 2"
@@ -1777,6 +1777,38 @@
     "nbre_pdc": 14,
     "prises": [
       "CCS",
+      "Type 2"
+    ]
+  },
+  "FRY55P2036447221543194626": {
+    "id": "FRY55P2036447221543194626",
+    "nom": "GOLF DE SABLE SOLESMES",
+    "adresse": "28 Rue des Mourettes, 26000 Valence, France",
+    "commune": "Sablé-sur-Sarthe",
+    "cp": "72300",
+    "lat": "47.818682",
+    "lon": "-0.358833",
+    "operateur": "YES55",
+    "enseigne": "GOLF DE SABLE SOLESMES",
+    "puissance_max": 7.36,
+    "nbre_pdc": 2,
+    "prises": [
+      "Type 2"
+    ]
+  },
+  "FRY55P72300SCTELECEAU": {
+    "id": "FRY55P72300SCTELECEAU",
+    "nom": "ELEC'EAU",
+    "adresse": "28 Rue des Mourettes, 26000 Valence, France",
+    "commune": "Sablé-sur-Sarthe",
+    "cp": "72300",
+    "lat": "47.841511",
+    "lon": "-0.346221",
+    "operateur": "YES55",
+    "enseigne": "ELEC'EAU",
+    "puissance_max": 7.36,
+    "nbre_pdc": 1,
+    "prises": [
       "Type 2"
     ]
   },
