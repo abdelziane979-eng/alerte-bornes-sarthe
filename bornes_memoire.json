@@ -31,6 +31,22 @@
       "Type 2"
     ]
   },
+  "FR55CP72610SPCP4PRRAR2": {
+    "id": "FR55CP72610SPCP4PRRAR2",
+    "nom": "PARKING RUE ABBE ROUSSEL - SAINT-PATERNE-LE CHEVAIN",
+    "adresse": "6, Place de l'Eglise 72610 Saint-Paterne - Le Chevain",
+    "commune": "Saint-Paterne - Le Chevain",
+    "cp": "72610",
+    "lat": "48.41448",
+    "lon": "0.108274",
+    "operateur": "ELECTRIC 55 CHARGING",
+    "enseigne": "ELECTRIC 55 CHARGING",
+    "puissance_max": 22.08,
+    "nbre_pdc": 2,
+    "prises": [
+      "Type 2"
+    ]
+  },
   "FR55CP72610SPCP9PLM2": {
     "id": "FR55CP72610SPCP9PLM2",
     "nom": "PARKING DU MANOIR - SAINT-PATERNE-LE CHEVAIN",
@@ -1675,7 +1691,7 @@
     "lon": "0.237465",
     "operateur": "See You Sun",
     "enseigne": "Le mans sun ",
-    "puissance_max": 7.4,
+    "puissance_max": 22.0,
     "nbre_pdc": 1,
     "prises": [
       "Type 2"
