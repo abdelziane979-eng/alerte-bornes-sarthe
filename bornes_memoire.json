@@ -31,6 +31,22 @@
       "Type 2"
     ]
   },
+  "FR55CP72300PREP6PSDF2": {
+    "id": "FR55CP72300PREP6PSDF2",
+    "nom": "PARKING SALLE DES FETES - PRECIGNE",
+    "adresse": "14, Rue de Durtal 72300 Précigné",
+    "commune": "Précigné",
+    "cp": "72300",
+    "lat": "47.764597",
+    "lon": "-0.323973",
+    "operateur": "ELECTRIC 55 CHARGING",
+    "enseigne": "ELECTRIC 55 CHARGING",
+    "puissance_max": 22.08,
+    "nbre_pdc": 2,
+    "prises": [
+      "Type 2"
+    ]
+  },
   "FR55CP72610SPCP4PRRAR2": {
     "id": "FR55CP72610SPCP4PRRAR2",
     "nom": "PARKING RUE ABBE ROUSSEL - SAINT-PATERNE-LE CHEVAIN",
@@ -1691,7 +1707,7 @@
     "lon": "0.237465",
     "operateur": "See You Sun",
     "enseigne": "Le mans sun ",
-    "puissance_max": 22.0,
+    "puissance_max": 7.4,
     "nbre_pdc": 1,
     "prises": [
       "Type 2"
